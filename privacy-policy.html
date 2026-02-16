@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Privacy Policy - Natural Fiber Finder</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+        
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', system-ui, sans-serif;
+            line-height: 1.6;
+            color: #2d3748;
+            background: linear-gradient(135deg, #f5f7fa 0%, #c3cfe2 100%);
+            min-height: 100vh;
+            padding: 40px 20px;
+        }
+        
+        .container {
+            max-width: 800px;
+            margin: 0 auto;
+            background: rgba(255, 255, 255, 0.95);
+            backdrop-filter: blur(20px);
+            border-radius: 20px;
+            padding: 50px;
+            box-shadow: 0 20px 60px rgba(0, 0, 0, 0.1);
+        }
+        
+        .header {
+            text-align: center;
+            margin-bottom: 40px;
+            padding-bottom: 30px;
+            border-bottom: 2px solid #e2e8f0;
+        }
+        
+        .logo {
+            width: 80px;
+            height: 80px;
+            margin: 0 auto 20px;
+            background: #4a7c59;
+            border-radius: 50%;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
+        
+        .logo::before {
+            content: "🌿";
+            font-size: 40px;
+        }
+        
+        h1 {
+            font-size: 32px;
+            color: #1a202c;
+            margin-bottom: 10px;
+        }
+        
+        .subtitle {
+            color: #64748b;
+            font-size: 16px;
+        }
+        
+        .effective-date {
+            background: #f0fdf4;
+            border-left: 4px solid #4a7c59;
+            padding: 15px 20px;
+            margin: 30px 0;
+            border-radius: 8px;
+            color: #166534;
+        }
+        
+        h2 {
+            font-size: 24px;
+            color: #1a202c;
+            margin: 35px 0 20px;
+            padding-top: 20px;
+            border-top: 1px solid #e2e8f0;
+        }
+        
+        h2:first-of-type {
+            border-top: none;
+            padding-top: 0;
+        }
+        
+        p {
+            margin-bottom: 15px;
+            color: #4b5563;
+        }
+        
+        ul {
+            margin: 15px 0 15px 25px;
+            color: #4b5563;
+        }
+        
+        li {
+            margin-bottom: 10px;
+        }
+        
+        .highlight {
+            background: #dcfce7;
+            padding: 20px;
+            border-radius: 12px;
+            margin: 25px 0;
+            border: 1px solid #bbf7d0;
+        }
+        
+        .highlight p {
+            margin: 0;
+            color: #166534;
+            font-weight: 500;
+        }
+        
+        .contact {
+            background: #f8fafc;
+            padding: 25px;
+            border-radius: 12px;
+            margin-top: 40px;
+            text-align: center;
+        }
+        
+        .contact h3 {
+            margin-bottom: 10px;
+            color: #1a202c;
+        }
+        
+        .contact a {
+            color: #4a7c59;
+            text-decoration: none;
+            font-weight: 600;
+        }
+        
+        .contact a:hover {
+            text-decoration: underline;
+        }
+        
+        @media (max-width: 640px) {
+            .container {
+                padding: 30px 25px;
+            }
+            
+            h1 {
+                font-size: 28px;
+            }
+            
+            h2 {
+                font-size: 20px;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <div class="logo"></div>
+            <h1>Privacy Policy</h1>
+            <p class="subtitle">Natural Fiber Finder Chrome Extension</p>
+        </div>
+        
+        <div class="effective-date">
+            <strong>Effective Date:</strong> February 16, 2026
+        </div>
+        
+        <div class="highlight">
+            <p><strong>TL;DR:</strong> Natural Fiber Finder does not collect, store, or transmit any of your data. Everything happens locally in your browser.</p>
+        </div>
+        
+        <h2>Overview</h2>
+        <p>Natural Fiber Finder is a Chrome extension that helps you identify fiber composition in clothing products while shopping online. We are committed to protecting your privacy and being transparent about how the extension works.</p>
+        
+        <h2>Data Collection</h2>
+        <p><strong>We do not collect any data.</strong> Specifically, Natural Fiber Finder does NOT:</p>
+        <ul>
+            <li>Collect any personal information</li>
+            <li>Track your browsing history</li>
+            <li>Monitor which products you view or purchase</li>
+            <li>Access your shopping cart or payment information</li>
+            <li>Store information about the websites you visit</li>
+            <li>Send any data to external servers</li>
+            <li>Use cookies or tracking technologies</li>
+            <li>Share any information with third parties</li>
+        </ul>
+        
+        <h2>How the Extension Works</h2>
+        <p>Natural Fiber Finder operates entirely within your browser:</p>
+        <ul>
+            <li><strong>Scanning:</strong> When you visit a clothing product page, the extension scans the visible text on that page to detect fiber composition (e.g., "60% cotton, 40% polyester")</li>
+            <li><strong>Display:</strong> If fiber information is found, it displays a notification showing the natural vs. synthetic fiber breakdown</li>
+            <li><strong>Local Processing:</strong> All text analysis happens locally on your device - nothing is sent to any server</li>
+        </ul>
+        
+        <h2>Permissions Explained</h2>
+        <p>The extension requires the following permissions to function:</p>
+        
+        <h3>activeTab & Host Permissions</h3>
+        <p><strong>Why we need it:</strong> To read product page content and detect fiber composition information.</p>
+        <p><strong>What we do:</strong> The extension scans the current tab for text patterns like "100% cotton" or "60% polyester, 40% cotton" only when you're on a product page.</p>
+        <p><strong>What we DON'T do:</strong> We do not access content on non-product pages, track your browsing, or monitor your activity.</p>
+        
+        <h3>storage Permission</h3>
+        <p><strong>Why we need it:</strong> To save your personal preferences.</p>
+        <p><strong>What we store:</strong> Only two settings:</p>
+        <ul>
+            <li>Whether to show fiber notifications (on/off)</li>
+            <li>Your minimum natural fiber percentage threshold (default: 50%)</li>
+        </ul>
+        <p><strong>What we DON'T store:</strong> No personal data, browsing history, product information, or shopping behavior.</p>
+        
+        <h2>Third-Party Services</h2>
+        <p>Natural Fiber Finder does not integrate with any third-party services, analytics platforms, or advertising networks. We do not use:</p>
+        <ul>
+            <li>Google Analytics</li>
+            <li>Facebook Pixel</li>
+            <li>Any tracking or analytics services</li>
+            <li>Any external APIs or servers</li>
+        </ul>
+        
+        <h2>Data Security</h2>
+        <p>Since we don't collect or transmit any data, there is no data to secure or protect from unauthorized access. All processing happens locally within your browser's secure environment.</p>
+        
+        <h2>Children's Privacy</h2>
+        <p>Natural Fiber Finder does not knowingly collect information from anyone, including children under 13. The extension is designed for general use while shopping for clothing online.</p>
+        
+        <h2>Changes to This Policy</h2>
+        <p>We may update this privacy policy from time to time. Any changes will be reflected by updating the "Effective Date" at the top of this page. We encourage you to review this policy periodically.</p>
+        
+        <h2>Open Source</h2>
+        <p>The extension's code is transparent and can be inspected. We believe in building trust through transparency.</p>
+        
+        <h2>Your Rights</h2>
+        <p>Since we don't collect any data about you, there is no data to:</p>
+        <ul>
+            <li>Access</li>
+            <li>Correct</li>
+            <li>Delete</li>
+            <li>Export</li>
+            <li>Object to processing of</li>
+        </ul>
+        <p>You are in complete control - simply uninstall the extension at any time if you no longer wish to use it.</p>
+        
+        <div class="contact">
+            <h3>Questions or Concerns?</h3>
+            <p>If you have any questions about this privacy policy or the extension, please contact us at:</p>
+            <p><a href="mailto:your-email@example.com">your-email@example.com</a></p>
+        </div>
+    </div>
+</body>
+</html>
